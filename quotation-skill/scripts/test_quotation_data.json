@@ -1,0 +1,76 @@
+{
+  "quotation_id": "#20260413/4036/ID/0001",
+  "date": "2026-04-13",
+  "valid_till": "2026-04-28",
+  "customer": {
+    "company_name": "Aura Lifestyle Group",
+    "description": "A premium collection of double-walled vacuum insulated tumblers for the upcoming lifestyle drop."
+  },
+  "account_manager": {
+    "name": "Michael Angaa",
+    "title": "Sourcy's Account Manager",
+    "photo_url": ""
+  },
+  "lead_time_days": 30,
+  "skus": [
+    {
+      "sku_number": 1,
+      "description": "Insulated Travel Tumbler",
+      "customer_quantity": 2500,
+      "options": [
+        {
+          "option_label": "Option A",
+          "product_name": "Classic Matte Black",
+          "image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuDETnb_KA340Q3sYHuFPMjyPQxM-EyqYLXzEnRN6tDkLnp7aFM7t5VA36aZnK4t813f7ZR2ebv7_yHWCIMbbnvrkHzpkXMwkzNkPaSgCZyB6Fa0IWy1a4FCFoxdDgnWsCBCODKZb7Exf-80tfmaECl13TbQjrBAgTPdKET8jS4qlnAtkMBw2JgdJ7UMvpYDBjIzNSw3NQ7RUsKL8B-fhozV_4__VRrD-iM-Ob7WXobtCc5iKcBFqUJgp0OQTuetQc-g18icZ4J7dCk",
+          "specs_text": "304 Stainless Steel, 500ml, double wall vacuum insulation. Fingerprint resistant matte coating.",
+          "fob_price_usd": 8.50,
+          "moq": 500,
+          "moq_unit": "pcs",
+          "supplier_id": "sup-001"
+        },
+        {
+          "option_label": "Option B",
+          "product_name": "Brushed Steel",
+          "image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuDncsx-t4Rc_bXoo85GFIglynfWlgfQrEuY_jMkPoSpf5XaM4TjegEU63N8bcszjw_oa8sIEz2MKsMzs9TAMdo6no_8Sk3Z-tiCK6ZfdBnCVMbi8l6fk_oGja5t4m_WE7qIBn0q116-cF79tKE8GHXwd2OqmQd3RUZLBWmeuBe-W5GUC-4M-8slk6JNLuYzV4idI2N1D7TdC4uZO0rVSuQp_jT3-4qrvOY8rQkTcyk4-h60_5R9dX6NummpvLD57zWBkl_4sSlDqFo",
+          "specs_text": "304 Stainless Steel, 500ml, double wall. Industrial brushed finish with clear coat protection.",
+          "fob_price_usd": 7.95,
+          "moq": 500,
+          "moq_unit": "pcs",
+          "supplier_id": "sup-002"
+        },
+        {
+          "option_label": "Option C",
+          "product_name": "Terracotta Clay",
+          "image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuC4TF1Dn82OL_Np7zJS-EWcTF1OX7YrUQl5dSOkJJPgtijfpUPdweAcgJ9CZf8S46nrXfO26OGV80yeYm20m7ysmIYKbsCbmOKn1mlNJwNZp6JKkfofVOO0L8AnTb_N_Zwp4Iy69QebpeuGsp8AvACk9TAd3Jvjh94Xat9sHz_TDcG19XxmkXn4CFcOPfHde0fLIRkbLY-Rbhrql3iUXNwtcHwrU3e_bd_hzyeur1jLNNsvnn1uB54pQjbo3Dzr5Ag-K5piMjs75UE",
+          "specs_text": "Powder Coated, 500ml, double wall. Durable textured finish in earthy ochre tones.",
+          "fob_price_usd": 9.20,
+          "moq": 500,
+          "moq_unit": "pcs",
+          "supplier_id": "sup-003"
+        },
+        {
+          "option_label": "Option D",
+          "product_name": "Midnight Navy",
+          "image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuAX_C6auxmdWXyHX5XeRF4tAN6jG6zg0T2-gJvrBhe2ie-T86TNrAB5Hp3rzdOKdvvrnwZq8LokV76r1JFmp1wwFDPFJ4UA8TeH2rTUw9zR5ly-shj-2gUVryNrQLKLolbhwRf1nnNKgbhyq9Z4kirmZNioIFr8PwEXLkMZY_EEEEJqqm_mv_sZtZtsdiVdkl1gfZsQlG0K7A_DPlxFrqKLp35l7GiK9b_2Sz_SWZkN4loRddeSFERipoyYFa-6VS8koBO4kXQSsnI",
+          "specs_text": "Powder Coated, 500ml, double wall. Deep navy satin finish with laser-engraved logo option.",
+          "fob_price_usd": 9.20,
+          "moq": 500,
+          "moq_unit": "pcs",
+          "supplier_id": "sup-004"
+        },
+        {
+          "option_label": "Option E",
+          "product_name": "Premium Copper",
+          "image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuBuOqf8xsStVS0hiUUra82xUaZf9Q0WN_WQB8vse-b6blbkJGIwmGqbOea8Sf63729WBNu8NP7WZIoNpT69tETq4DXTtLf-GLCdqtyROfBsJFr2mO5q7rL__i1qtqnv8QT_2Vo4Ev_ICLyHv1fLlqCBRg_b609i8MDHGgW51iW3yDW9WXUwXA9Ef2vS3Pj4E0-NNWIkpQ1sUscOPQ1qj6wBYh46AKfwHbhrFvtE3j8EPDjnBdpOai1JktJglGFO4Hs1FCNf1MScTXI",
+          "specs_text": "Copper Plated, 500ml, vacuum insulated. Mirror finish exterior with high-performance thermal retention.",
+          "fob_price_usd": 12.50,
+          "moq": 500,
+          "moq_unit": "pcs",
+          "supplier_id": "sup-005"
+        }
+      ]
+    }
+  ],
+  "support_email": "info@sourceyglobal.com",
+  "company_legal_name": "Sourcy Global Private Limited"
+}
